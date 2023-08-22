@@ -6,14 +6,14 @@ AG ip=%u.%u.%u.%u port=%u v=%u.%u.%u serial=%s name=%s ports=%u antennas=%u mode
 UDP broadcasted message is formatted as a string that starts with 'AG' followed by multiple property=value pairs separated by white space.
 
 ```
-ip        //LAN IP address for client connection(s)
-port      //TCP port for client connection(s)
-v         //Firmware version installed
-name      //User-defined network name
-ports     //Number of radio ports available
-antennas  //Number of antenna ports available
-mode      //AG stack operating mode [master|slave]
-uptime    //Number of seconds since the last power-on
+ip        // LAN IP address for client connection(s)
+port      // TCP port for client connection(s)
+v         // Firmware version installed
+name      // User-defined network name
+ports     // Number of radio ports available
+antennas  // Number of antenna ports available
+mode      // AG stack operating mode [master|slave]
+uptime    // Number of seconds since the last power-on
 ```
 
 UDP packet with above information is broadcasted on local area network every 1 second.
