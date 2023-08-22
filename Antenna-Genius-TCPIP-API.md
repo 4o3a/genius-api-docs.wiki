@@ -50,3 +50,7 @@ S<handle>|<message>
 The period character is used as a decimal separator independent of the locale.
 
 A detailed list of status responses can be found in [Status Responses](.)
+
+## Antenna Genius TCP/IP Commands
+
+## Antenna Genius TCP/IP Statuses
