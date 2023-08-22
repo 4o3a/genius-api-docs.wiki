@@ -6,7 +6,6 @@ Example:
 ```
 AG ip=192.168.1.39 port=9007 v=4.0.22 serial=9A-3A-DC name=Ranko_4O3A ports=2 antennas=8 mode=master uptime=3034
 
-
 ip        = LAN IP address for client connection(s)
 port      = TCP port for client connection(s)
 v         = firmware version installed
