@@ -9,6 +9,7 @@ UDP broadcasted message is formatted as a string that starts with 'AG' followed 
 ip        // LAN IP address for client connection(s)
 port      // TCP port for client connection(s)
 v         // Firmware version installed
+serial    // Unique serial number generated based on network adapter MAC address
 name      // User-defined network name
 ports     // Number of radio ports available
 antennas  // Number of antenna ports available
