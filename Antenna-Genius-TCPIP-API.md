@@ -48,7 +48,7 @@ S<0>|<message>
 ```
 The period character is used as a decimal separator independent of the locale.
 
-A detailed list of status responses can be found in [Status Responses](#antenna-genius-tcpip-statuses)
+A detailed list of status responses can be found in [Status Responses](Antenna-Genius-TCPIP-API#antenna-genius-tcpip-statuses)
 
 ## Antenna Genius TCP/IP Commands
 - [antenna]() → list and configure antenna port(s)
