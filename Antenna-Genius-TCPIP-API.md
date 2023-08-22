@@ -9,7 +9,8 @@ The command API is accessed using a TCP/IP socket connection to port 9007 of the
 
 ## TCP/IP Command Protocol
 ### Command Prologue
-Upon connecting to the client port, Antenna Genius will provide the firmware version installed, followed by the 'AG' identifier, and optional 'AUTH' phrase if the client connection is initiated from WAN. This information is provided each time the client connects to the Antenna Genius.
+Upon connecting to the client port, Antenna Genius will provide the firmware version installed, followed by the 'AG' identifier, and optional 'AUTH' phrase if the client connection is initiated from WAN. 
+This information is provided each time the client connects to the Antenna Genius.
 
 ```
 V<d.e.a.b> AG [AUTH]
