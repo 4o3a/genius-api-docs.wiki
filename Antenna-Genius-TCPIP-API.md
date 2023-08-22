@@ -50,7 +50,7 @@ The period character is used as a decimal separator independent of the locale.
 
 A detailed list of status responses can be found in [Status Responses](Antenna-Genius-TCPIP-API#antenna-genius-tcpip-statuses)
 
-## Antenna Genius TCP/IP Commands
+## TCP/IP Commands
 - [antenna]() → list and configure antenna port(s)
 - [auth]() → authenticate clients connected from outside of the local area network
 - [band]() → list and configure band(s)
@@ -67,7 +67,7 @@ A detailed list of status responses can be found in [Status Responses](Antenna-G
 - [stack]() → configuring AG stack
 - [sub]() → subscribe to a specific status messages
 - [unsub]() → unsubscribe from a specific status messages
-## Antenna Genius TCP/IP Statuses
+## TCP/IP Statuses
 - [antenna]() → propagation of antenna changes
 - [group]() → propagation of output group changes
 - [output]() → propagation of output changes
