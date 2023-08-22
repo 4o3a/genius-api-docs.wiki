@@ -39,3 +39,14 @@ R<seq_number>|<hex_response>|Message
 <message>      = response value for parsing
 ```
 A list of responses can be found on the [known_responses](.) page.
+### Status Format
+Objects in the device will send out status when they are changed. To find out about objects, the client must have either subscribed to the status for the object. Status messages are asynchronous and can be sent to the client at any time. Status Format (from device to client):
+```
+S<handle>|<message>
+
+<handle>    = the handle of the client that triggered the update (or 0 for a command line/system change)
+<message>   = status value for parsing
+```
+The period character is used as a decimal separator independent of the locale.
+
+A detailed list of status responses can be found in [Status Responses](.)
