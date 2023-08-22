@@ -6,7 +6,7 @@ AG ip=%u.%u.%u.%u port=%u v=%u.%u.%u serial=%s name=%s ports=%u antennas=%u mode
 UDP broadcasted message is formatted as a string that starts with 'AG' followed by multiple property=value pairs separated by white space.
 
 ```
-IP        //LAN IP address for client connection(s)
+ip        //LAN IP address for client connection(s)
 port      //TCP port for client connection(s)
 v         //Firmware version installed
 name      //User-defined network name
