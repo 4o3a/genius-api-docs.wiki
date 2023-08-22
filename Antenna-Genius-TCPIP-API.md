@@ -51,5 +51,10 @@ The period character is used as a decimal separator independent of the locale.
 A detailed list of status responses can be found in [Status Responses](.)
 
 ## Antenna Genius TCP/IP Commands
-- [auth]() → authenticate clients connected from outside of local area network
+- [antenna]() → list and configure antenna port(s)
+- [auth]() → authenticate clients connected from outside of the local area network
+- [band]() → list and configure band(s)
+- [conf]() → get configuration properties, factory reset the configuration
+- []() → 
+- []() → 
 ## Antenna Genius TCP/IP Statuses
