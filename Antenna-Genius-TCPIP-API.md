@@ -44,7 +44,7 @@ Objects in the device will send out status when they are changed. To find out ab
 ```
 S<handle>|<message>
 
-<handle>    = the handle of the client that triggered the update (or 0 for a command line/system change)
+<handle>    = always '0' / reserved for future use
 <message>   = status value for parsing
 ```
 The period character is used as a decimal separator independent of the locale.
