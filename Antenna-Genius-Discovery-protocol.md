@@ -19,4 +19,4 @@ mode      // AG stack operating mode [master|slave]
 uptime    // Number of seconds since the last power-on
 ```
 
-UDP packet with the above information is broadcasted on the local area network every 1 second.
+UDP packet with the above information is broadcasted on the local area network every 1 second by every connected Antenna Genius device.
