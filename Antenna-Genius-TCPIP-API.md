@@ -55,17 +55,16 @@ A detailed list of status responses can be found in [Status Responses](.)
 - [auth]() → authenticate clients connected from outside of the local area network
 - [band]() → list and configure band(s)
 - [conf]() → get configuration properties, factory reset the configuration
-- [flex]() → 
-- [group]() → 
-- [info]() → 
-- [keepalive]() → 
-- [name]() → 
-- [network]() → 
-- [output]() → 
-- [ping]() → 
-- [port]() → 
-- [reboot]() → 
-- [stack]() → 
-- [sub]() → 
-- [unsub]() → 
+- [flex]() → configuring integration with FlexRadio
+- [group]() → list and configure output group(s)
+- [info]() → get device basic info
+- [keepalive]() → enable or disable keepalive mechanism
+- [network]() → network parameter configuration
+- [output]() → list and configure output(s)
+- [ping]() → inform the keepalive mechanism that the client is active
+- [port]() → list and configure radio port(s)
+- [reboot]() → reboot the device
+- [stack]() → configuring AG stack
+- [sub]() → subscribe to a specific status messages
+- [unsub]() → unsubscribe from a specific status messages
 ## Antenna Genius TCP/IP Statuses
