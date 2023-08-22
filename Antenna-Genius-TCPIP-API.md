@@ -20,3 +20,13 @@ V          = indicates version information
 AG         = indicates the type of the device (Antenna Genius = AG)
 AUTH       = if the client connection is initiated from WAN, the client must authenticate itself
 ```
+
+### Command Format
+Once the connection is established, the client may begin sending commands to the device. Commands follow a general ASCII format. Command format (from client to radio):
+```
+C<seq_number>|command<terminator>
+
+C             = indicates a command
+<seq_number>  = sequence number, numeric, 1 to 255
+<terminator>  = 0x0D
+```
