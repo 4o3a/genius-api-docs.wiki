@@ -4,7 +4,10 @@ UDP broadcasted message is formatted as a string that starts with 'AG' followed 
 ```
 AG ip=%u.%u.%u.%u port=%u v=%u.%u.%u serial=%s name=%s ports=%u antennas=%u mode=%s uptime=%u
 ```
-
+```
+Example:
+AG ip=192.168.1.39 port=9007 v=4.0.22 serial=9A-3A-DC name=Ranko_4O3A ports=2 antennas=8 mode=master uptime=3034
+```
 ```
 ip        // LAN IP address for client connection(s)
 port      // TCP port for client connection(s)
