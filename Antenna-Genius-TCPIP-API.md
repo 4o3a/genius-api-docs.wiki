@@ -1,4 +1,3 @@
-### Antenna Genius TCP/IP API
 The Antenna Genius (AG) TCP/IP API performs the following functions:
 
 1. Issuing [commands](/) to the AG
