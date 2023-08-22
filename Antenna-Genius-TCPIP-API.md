@@ -20,7 +20,6 @@ V          = indicates version information
 AG         = indicates the type of the device (Antenna Genius = AG)
 AUTH       = if the client connection is initiated from WAN, the client must authenticate itself
 ```
-
 ### Command Format
 Once the connection is established, the client may begin sending commands to the device. Commands follow a general ASCII format. Command format (from client to radio):
 ```
@@ -30,7 +29,6 @@ C             = indicates a command
 <seq_number>  = sequence number, numeric, 1 to 255
 <terminator>  = 0x0D
 ```
-
 ### Response Format
 All commands receive responses from the device. At least one response will be sent for each command received by the client. The response is tied to the command by the sequence number supplied by the client. This sequence number will be echoed back to the client in the response. The client should check the hex response to determine if the command issued was successful. A zero (0) value indicates success. Any other value represents a failure of the command to execute. The response value is unique and provides insight into the failure mode. It is recommended that any decisions that are made by the client based on a response should use the hexadecimal response to make the decisions. Response Format (from radio to client):
 ```
