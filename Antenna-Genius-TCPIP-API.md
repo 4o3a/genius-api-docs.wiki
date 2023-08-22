@@ -68,3 +68,8 @@ A detailed list of status responses can be found in [Status Responses](.)
 - [sub]() → subscribe to a specific status messages
 - [unsub]() → unsubscribe from a specific status messages
 ## Antenna Genius TCP/IP Statuses
+- [antenna]() → propagation of antenna changes
+- [group]() → propagation of output group changes
+- [output]() → propagation of output changes
+- [port]() → propagation of port changes
+- [relay]() → propagation of output relay status
