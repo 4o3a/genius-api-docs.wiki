@@ -41,9 +41,9 @@ A list of responses can be found on the [known_responses](.) page.
 ### Status Format
 Objects in the device will send out status when they are changed. To find out about objects, the client must have either subscribed to the status for the object. Status messages are asynchronous and can be sent to the client at any time. Status Format (from device to client):
 ```
-S<handle>|<message>
+S<0>|<message>
 
-<handle>    = always '0' / reserved for future use
+<0>         = reserved for future use
 <message>   = status value for parsing
 ```
 The period character is used as a decimal separator independent of the locale.
