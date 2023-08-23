@@ -12,10 +12,10 @@ Upon connecting to the client port, Antenna Genius will provide the firmware ver
 
 This information is provided each time the client connects to the Antenna Genius.
 ```
-V<d.e.a.b> AG[ AUTH]
+V<a.b.c> AG[ AUTH]
 
 V          = indicates version information
-<d.e.a.b>  = major version number in decimal '.' minor version number in decimal '.' a '.' b
+<a.b.c>    = major version number in decimal '.' minor version number in decimal '.' build version number in decimal
 AG         = indicates the type of the device (Antenna Genius = AG)
 AUTH       = if the client connection is initiated from WAN, the client must authenticate itself
 ```
