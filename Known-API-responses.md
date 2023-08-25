@@ -1,4 +1,4 @@
-The 4O3A Genius API can produce a number of error codes that provide clues about why a particular command failed. This list contains the list of errors, warnings and information codes that exist at the time of the last update of this page.
+The 4O3A Genius API can produce a number of error codes that provide clues about why a particular command failed. This list contains the list of errors, warnings and information codes that exist in the API.
 
 ```
 #define CLIENT_ERROR_BASE       0x00                        // OK
