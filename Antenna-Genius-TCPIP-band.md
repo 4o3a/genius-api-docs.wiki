@@ -1,5 +1,5 @@
 ### LIST
-This command is used to list the available bands recognized by the device based on the frequency retrieved via any of the frequency sources (FLEX, LAN, etc.)
+This command is used to list the available band slots (0-15) available on the device, based on the frequency retrieved via any of the frequency sources (FLEX, LAN, etc.)
 
 Example:
 ```
