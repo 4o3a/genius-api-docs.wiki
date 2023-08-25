@@ -4,7 +4,7 @@ C<seq_number>|reboot
 ```
 Example:
 ```
-C1|eboot
+C1|reboot
 ```
 Response Example:
 ```
