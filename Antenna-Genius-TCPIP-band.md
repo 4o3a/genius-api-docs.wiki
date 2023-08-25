@@ -30,3 +30,28 @@ R9|0|band 14 name=Custom_3 freq_start=0.000000 freq_stop=0.000000
 R9|0|band 15 name=Custom_4 freq_start=0.000000 freq_stop=0.000000
 R9|0|
 ```
+
+### SET
+All bands are configurable in terms of name, start frequency, and end frequency upon which the device will detect the current band.
+```
+C<seq_number>|band set <band_id> [name=<name>] [freq_start=<name>] [freq_stop=<name>]
+
+<band_id>     = band identifier (1-15). Cannot be 0 as it is reserved for a None band / no band data
+<name>        = custom band name
+<freq_start>  = frequency start
+<freq_stop>   = frequency stop
+```
+Example:
+```
+C7|band set 12 name=My_special_band freq_start=5.000000 freq_stop=5.200000
+```
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
+| Hex Response | Meaning |
+|---|---|
+|0x00|OK subscription registered|
+|0x20|Incorrect command parameter(s)|
+
+Response Example:
+```
+R7|0|
+```
