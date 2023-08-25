@@ -1,4 +1,4 @@
-Authorizes the client to operate with the device if the connection is established from WAN
+Authorizes the client to control the device if the connection is established from WAN
 ```
 C<seq_number>|auth code=<code>
 
