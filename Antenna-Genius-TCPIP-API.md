@@ -61,7 +61,7 @@ A detailed list of status responses can be found in [Status Responses](Antenna-G
 - [keepalive]() → enable or disable keepalive mechanism
 - [network]() → network parameter configuration
 - [output]() → list and configure output(s)
-- [ping]() → inform the keepalive mechanism that the client is active
+- [ping](Antenna-Genius-TCPIP-ping) → inform the keepalive mechanism that the client is active
 - [port]() → list and configure radio port(s)
 - [reboot]() → reboot the device
 - [stack]() → configuring AG stack
