@@ -7,4 +7,4 @@
 
 
 
-* [Known API responses](Known-API-responses)
+[Known API responses](Known-API-responses)
