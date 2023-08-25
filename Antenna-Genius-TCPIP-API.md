@@ -51,25 +51,25 @@ The period character is used as a decimal separator independent of the locale.
 A detailed list of status responses can be found in [Status Responses](Antenna-Genius-TCPIP-API#antenna-genius-tcpip-statuses)
 
 ## TCP/IP Commands
-- [antenna]() → list and configure antenna port(s)
-- [auth]() → authenticate clients connected from outside of the local area network
-- [band]() → list and configure band(s)
-- [conf]() → get configuration properties, factory reset the configuration
-- [flex]() → configuring integration with FlexRadio
-- [group]() → list and configure output group(s)
-- [info]() → get device basic info
-- [keepalive]() → enable or disable keepalive mechanism
-- [network]() → network parameter configuration
-- [output]() → list and configure output(s)
+- [antenna](Antenna-Genius-TCPIP-antenna) → list and configure antenna port(s)
+- [auth](Antenna-Genius-TCPIP-auth) → authenticate clients connected from outside of the local area network
+- [band](Antenna-Genius-TCPIP-band) → list and configure band(s)
+- [conf](Antenna-Genius-TCPIP-conf) → get configuration properties, factory reset the configuration
+- [flex](Antenna-Genius-TCPIP-flex) → configuring integration with FlexRadio
+- [group](Antenna-Genius-TCPIP-group) → list and configure output group(s)
+- [info](Antenna-Genius-TCPIP-info) → get device basic info
+- [keepalive](Antenna-Genius-TCPIP-keepalive) → enable or disable keepalive mechanism
+- [network](Antenna-Genius-TCPIP-network) → network parameter configuration
+- [output](Antenna-Genius-TCPIP-output) → list and configure output(s)
 - [ping](Antenna-Genius-TCPIP-ping) → inform the keepalive mechanism that the client is active
-- [port]() → list and configure radio port(s)
-- [reboot]() → reboot the device
-- [stack]() → configuring AG stack
-- [sub]() → subscribe to a specific status messages
-- [unsub]() → unsubscribe from a specific status messages
+- [port](Antenna-Genius-TCPIP-port) → list and configure radio port(s)
+- [reboot](Antenna-Genius-TCPIP-reboot) → reboot the device
+- [stack](Antenna-Genius-TCPIP-stack) → configuring AG stack
+- [sub](Antenna-Genius-TCPIP-sub) → subscribe to a specific status messages
+- [unsub](Antenna-Genius-TCPIP-unsub) → unsubscribe from a specific status messages
 ## TCP/IP Statuses
-- [antenna]() → propagation of antenna changes
-- [group]() → propagation of output group changes
-- [output]() → propagation of output changes
-- [port]() → propagation of port changes
-- [relay]() → propagation of output relay status
+- [antenna](Antenna-Genius-Status-Messages#ANTENNA) → propagation of antenna changes
+- [group](Antenna-Genius-Status-Messages#GROUP) → propagation of output group changes
+- [output](Antenna-Genius-Status-Messages#OUTPUT) → propagation of output changes
+- [port](Antenna-Genius-Status-Messages#PORT) → propagation of port changes
+- [relay](Antenna-Genius-Status-Messages#RELAY) → propagation of output relay status
