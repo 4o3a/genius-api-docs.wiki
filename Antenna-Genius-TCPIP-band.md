@@ -6,7 +6,7 @@ Example:
 C<seq_number>|band list
 ```
 
-The command will return the band configuration table in multiple messages with the same <seq_number> prior to returning the OK status.
+The command will return the band configuration table in multiple responses with the same <seq_number>, containing a message with band configuration, prior to returning the OK status.
 
 See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
 
