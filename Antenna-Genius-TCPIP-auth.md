@@ -8,7 +8,7 @@ Example:
 ```
 C54|auth code=123456
 ```
-See [Response Format](https://github.com/4o3a/genius-api-docs/wiki/Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
 | Hex Response | Meaning |
 |---|---|
 |0x00|OK authorized|
