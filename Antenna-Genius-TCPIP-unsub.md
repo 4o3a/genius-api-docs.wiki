@@ -1,3 +1,4 @@
+### UNSUB
 Unsubscribe stops a subscription that is in process for the objects that are listed in the unsub command. Subscriptions provide status messages for objects that are changed in the device, typically by the device itself. The general format of the unsubscribe command is:
 ```
 C<seq_number>|unsub <object> <object_id|all>
