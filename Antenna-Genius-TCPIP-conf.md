@@ -1,4 +1,4 @@
-### GET
+### CONF GET
 This command is used to get the configuration properties of the device
 ```
 C<seq_number>|conf get
@@ -14,7 +14,7 @@ C64|0|conf name=Antenna_Genius inband_port=0
 <name>         = user-defined network name
 <inband_port>  = inband port id (0=not configured, 1=A, 2=B)
 ```
-### SET
+### CONF SET
 This command is used to set the configuration properties of the device
 ```
 C<seq_number>|conf set [name=<name>] [inband_port=<port_id>]
@@ -36,7 +36,7 @@ Response Example:
 ```
 R7|0|
 ```
-### INIT
+### CONF INIT
 This command is used to initialize device configuration to a factory default.
 
 Note: This command will [reboot](Antenna-Genius-TCPIP-reboot) the device automatically after the command is executed.
