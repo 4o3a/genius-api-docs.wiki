@@ -1,4 +1,4 @@
-### INFO
+### GET
 Gets the device firmware, hardware and capability information
 ```
 C<seq_number>|info get
