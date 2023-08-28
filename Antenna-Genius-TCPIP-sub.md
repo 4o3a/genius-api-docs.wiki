@@ -7,7 +7,7 @@ This command will subscribe to messages produced by the device to inform a clien
 
 To unsubscribe from an object, use the [unsub](Antenna-Genius-TCPIP-unsub) command. This will revert the previous subscription command and discontinue status messages about the object.
 
-### SUB PORT
+### PORT
 Subscribe to the status of radio ports (A=1, B=2, or both)
 ```
 C<seq_number>|sub port <port_number|all>
