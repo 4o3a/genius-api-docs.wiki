@@ -1,5 +1,5 @@
 ### INFO
-Authorizes the client to control the device if the connection is established from WAN
+Gets the device firmware, hardware and capability information
 ```
 C<seq_number>|info get
 ```
