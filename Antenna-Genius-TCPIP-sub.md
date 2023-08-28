@@ -2,11 +2,11 @@
 This command will subscribe to messages produced by the device to inform a client of the status of certain objects. Once a subscription has been enabled, status messages will be sent to the client for changes in the object that is the target of the subscription. 
 
 Available objects are:
-- [antenna](#SUB-ANTENNA)
-- group     
-- output    
-- port      
-- relay     
+- [antenna](#ANTENNA)
+- [group](#GROUP)
+- [output](#OUTPUT)
+- [port](#PORT)
+- [relay](#RELAY)
 
 In the event that a subscription request is made for an object that does not exist, the following response will be generated:
 
