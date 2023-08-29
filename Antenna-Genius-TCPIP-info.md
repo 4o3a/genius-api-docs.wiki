@@ -19,7 +19,7 @@ R54|0|info v=4.0.22 date=2023-08-22 btl=1.6 hw=2.0 serial=9A-3A-DC name=Antenna_
 |date|Firmware build date|
 |btl|Bootloader version|
 |hw|Device hardware version|
-|serial|Unique serial number generated based on network adapter MAC address (last six hex numbers)|
+|serial|Unique serial number generated based on network adapter MAC address|
 |name|User-defined network name|
 |ports|Number of radio ports available|
 |antennas|Number of antenna ports available|
