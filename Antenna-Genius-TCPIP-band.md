@@ -1,9 +1,11 @@
 ### LIST
 This command is used to list the available band slots (0-15) on the device, upon which it detects the correct band number by configured frequency previously retrieved from any reliable frequency source (FLEX, LAN, etc.)
-
-Example:
 ```
 C<seq_number>|band list
+```
+Example:
+```
+C9|band list
 ```
 
 The command will return the band configuration table in multiple responses with the same <seq_number>, containing a message with band configuration, prior to returning the OK status.
