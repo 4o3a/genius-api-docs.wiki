@@ -26,5 +26,27 @@ R77|0|
 |callsign|Configured callsign|
 
 ### GET
+Gets the per-port (A and B) integration configuration parameters
+```
+C<seq_number>|flex get <port_id>
+
+<port_id>   = Port identifier / 1=A, 2=B
+```
+Example:
+```
+C12|flex get 1
+```
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
+
+Response Example:
+```
+R12|0|flex 1 serial= ant=ANT2 ptt=LAN
+```
+| Parameter | Value|
+|---|---|
+|id|Port identifier|
+|serial|Configured serial number|
+|ant|Port connected to antenna port|
+|ptt|PTT source - LAN or RCA|
 
 ### SET
