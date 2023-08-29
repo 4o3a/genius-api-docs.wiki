@@ -52,13 +52,9 @@ Example:
 C7|antenna set 3 name=My_antenna tx=0007 rx=0007 inband=0000
 ```
 See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
-| Hex Response | Meaning |
-|---|---|
-|0x00|OK subscription registered|
-|0x20|Incorrect command parameter(s)|
 
 Response Example:
 ```
 R7|0|
 ```
-Whenever the antenna name is changed, each connected client that previously executed [sub antenna](Antenna-Genius-TCPIP-sub#ANTENNA) will receive the update status "antenna reload" indicating that antenna name(s) have changed.
+Whenever the antenna name is changed, each connected client that previously executed [sub antenna](Antenna-Genius-TCPIP-sub#ANTENNA) will receive the update status "antenna reload" indicating that the antenna name(s) has changed.
