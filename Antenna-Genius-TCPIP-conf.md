@@ -26,11 +26,7 @@ Example:
 ```
 C7|conf set name=Ranko_4O3A inband_port=2
 ```
-See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
-| Hex Response | Meaning |
-|---|---|
-|0x00|OK subscription registered|
-|0x20|Incorrect command parameter(s)|
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
 
 Response Example:
 ```
