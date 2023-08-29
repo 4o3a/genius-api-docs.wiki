@@ -20,7 +20,7 @@ S0|port 2 auto=1 source=AUTO band=0 rxant=0 txant=0 inband=0 tx=0 inhibit=0
 The format of the message is the same as when parsing the [port get](Antenna-Genius-TCPIP-port#GET) command.
 
 ### RELAY
-A status message indicating output relay status has been changed, which is received by the clients subscribed to relay changes: [sub relay](Antenna-Genius-TCPIP-sub#RELAY)
+A status message indicating the output(s) or relay(s) state has been changed, which is received by the clients subscribed to relay changes: [sub relay](Antenna-Genius-TCPIP-sub#RELAY)
 ```
 S0|relay tx=00 rx=00 state=00
 ```
