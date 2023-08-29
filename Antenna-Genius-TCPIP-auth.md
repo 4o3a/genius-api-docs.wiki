@@ -15,6 +15,7 @@ Response Example:
 ```
 R54|0|  // OK - client authorized
 ```
+
 ```
 R54|FF|  // Incorrect authorization code - client not authorized
 ```
