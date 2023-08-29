@@ -10,7 +10,7 @@ C5|antenna list
 
 The command will return the antenna configuration table in multiple responses with the same <seq_number>, containing a message with the antenna configuration, prior to returning the OK status.
 
-See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
 
 Response Example:
 ```
