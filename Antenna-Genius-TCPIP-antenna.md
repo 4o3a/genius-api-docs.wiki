@@ -34,10 +34,8 @@ R5|0|
 
 Parameters like **tx**, **rx**, and **inband** are masks that represent if the antenna is available on a certain band (0-15) where each bit represents a band. 
 
-Example: 
-```
-0b0000000000000111 masks the antenna to be available on the first 3 configured bands and its hex value is **0x0007**, thus a returned value would be 0007
-```
+Example: 0b0000000000000111 masks the antenna to be available on the first 3 configured bands and its hex value is **0x0007**, thus a returned value would be 0007
+
 ### SET
 This command is used to configure antenna port parameters.
 ```
