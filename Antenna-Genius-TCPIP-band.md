@@ -15,7 +15,7 @@ R11|0|
 ```
 
 ### LIST
-This command is used to list the available band slots (0-15) on the device, upon which it detects the correct band number by configured frequency previously retrieved from any reliable frequency source (FLEX, LAN, etc.)
+This command is used to list the available band slots (0-15) on the device, based on which it detects the correct band by comparing the frequency retrieved from any reliable frequency source (FLEX, LAN, etc.)
 ```
 C<seq_number>|band list
 ```
