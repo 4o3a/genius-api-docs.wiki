@@ -1,19 +1,3 @@
-### INIT
-Initializes band configuration to a factory defaults.
-```
-C<seq_number>|band init
-```
-Example:
-```
-C11|band init
-```
-See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
-
-Response Example:
-```
-R11|0|
-```
-
 ### LIST
 This command is used to list the available band slots (0-15) on the device, based on which it detects the correct band by comparing the frequency retrieved from any reliable frequency source (FLEX, LAN, etc.)
 ```
@@ -74,4 +58,20 @@ See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on t
 Response Example:
 ```
 R7|0|
+```
+
+### INIT
+Initializes band configuration to a factory defaults.
+```
+C<seq_number>|band init
+```
+Example:
+```
+C11|band init
+```
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
+
+Response Example:
+```
+R11|0|
 ```
