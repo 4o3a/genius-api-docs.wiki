@@ -29,12 +29,17 @@ R9|0|band 13 name=Custom_2 freq_start=0.000000 freq_stop=0.000000
 R9|0|band 14 name=Custom_3 freq_start=0.000000 freq_stop=0.000000
 R9|0|band 15 name=Custom_4 freq_start=0.000000 freq_stop=0.000000
 R9|0|
+
+<band_id>     = band identifier (0-15)
+<name>        = custom band name
+<freq_start>  = frequency start
+<freq_stop>   = frequency stop
 ```
 
 ### SET
 All bands are configurable in terms of name, start frequency, and end frequency upon which the device will detect the current band.
 ```
-C<seq_number>|band set <band_id> [name=<name>] [freq_start=<name>] [freq_stop=<name>]
+C<seq_number>|band set <band_id> [name=<name>] [freq_start=<freq_start>] [freq_stop=<freq_stop>]
 
 <band_id>     = band identifier (1-15). Cannot be 0 as it is reserved for a None band / no band data
 <name>        = custom band name
