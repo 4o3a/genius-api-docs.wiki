@@ -26,7 +26,7 @@ C9|band list
 
 The command will return the band configuration table in multiple responses with the same <seq_number>, containing a message with band configuration, prior to returning the OK status.
 
-See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
 
 Response Example:
 ```
@@ -69,11 +69,7 @@ Example:
 ```
 C7|band set 12 name=My_special_band freq_start=5.000000 freq_stop=5.200000
 ```
-See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
-| Hex Response | Meaning |
-|---|---|
-|0x00|OK subscription registered|
-|0x20|Incorrect command parameter(s)|
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
 
 Response Example:
 ```
