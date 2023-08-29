@@ -14,7 +14,8 @@ See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on t
 Response Example:
 ```
 R54|0|  // OK - client authorized
-
+```
+```
 R54|FF|  // Incorrect authorization code - client not authorized
 ```
 
