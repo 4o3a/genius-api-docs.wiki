@@ -57,4 +57,4 @@ Response Example:
 ```
 R7|0|
 ```
-Whenever the antenna name is changed, each connected client that previously executed [sub antenna](Antenna-Genius-TCPIP-sub#ANTENNA) will receive the update status "antenna reload" indicating that the antenna name(s) has changed.
+Whenever the antenna name is changed, each connected client that previously executed [sub antenna](Antenna-Genius-TCPIP-sub#ANTENNA) will receive the [antenna reload](Antenna-Genius-Status-Messages#ANTENNA) update status indicating that the antenna name(s) has changed.
