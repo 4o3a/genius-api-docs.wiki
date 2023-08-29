@@ -28,11 +28,11 @@ R5|0|
 |---|---|
 |id|Antenna identifier 1 - xx|
 |name|Custom antenna name|
-|tx|Hexadecimal TX band mask|
-|rx|Hexadecimal RX band mask|
-|inband|Hexadecimal Inband band mask|
+|tx|TX band mask (hex)|
+|rx|RX band mask (hex)|
+|inband|Inband band mask (hex)|
 
-Parameters like **tx**, **rx** and **inband** are masks that represent if the antenna is available on a certain band (0-15) where each bit represents a band. Example: 0b0000000000000111 masks the antenna to be available on the first 3 configured bands and its hex value is **0x0007** = 0007
+Parameters like **tx**, **rx**, and **inband** are masks that represent if the antenna is available on a certain band (0-15) where each bit represents a band. Example: 0b0000000000000111 masks the antenna to be available on the first 3 configured bands and its hex value is **0x0007**, thus a returned value would be 0007
 
 ### SET
 This command is used to configure antenna port parameters.
@@ -49,7 +49,7 @@ Example:
 ```
 C7|antenna set 3 name=My_antenna tx=0007 rx=0007 inband=0000
 ```
-See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
 | Hex Response | Meaning |
 |---|---|
 |0x00|OK subscription registered|
