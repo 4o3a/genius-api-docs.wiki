@@ -7,7 +7,7 @@ Example:
 ```
 C11|band init
 ```
-See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
 
 Response Example:
 ```
