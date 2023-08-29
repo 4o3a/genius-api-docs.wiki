@@ -11,7 +11,7 @@ C77|flex list
 
 The command will return the list of discovered radios in multiple responses with the same <seq_number>, containing a message with radio information prior to returning the OK status.
 
-See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
 
 Response Example:
 ```
@@ -36,7 +36,7 @@ Example:
 ```
 C12|flex get 1
 ```
-See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
 
 Response Example:
 ```
@@ -63,7 +63,7 @@ Example:
 ```
 C8|flex set 1 serial=1514-3143-6700-7544 ant=ANT1 ptt=LAN
 ```
-See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
 
 Response Example:
 ```
