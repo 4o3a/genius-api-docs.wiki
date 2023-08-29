@@ -7,6 +7,8 @@ Example:
 ```
 C54|info get
 ```
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
+
 Response Example:
 ```
 R54|0|info v=4.0.22 date=2023-08-22 btl=1.6 hw=2.0 serial=9A-3A-DC name=Antenna_Genius ports=2 antennas=8 mode=master uptime=3600
