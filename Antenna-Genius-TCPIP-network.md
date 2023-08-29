@@ -18,6 +18,6 @@ R34|0|network dhcp=1 address=192.168.1.39 netmask=255.255.255.0 gateway=192.168.
 |dhcp|DHCP enabled (0 or 1)|
 |address|Primary IP address|
 |netmask|Network mask|
-|gateway|Gateway|
+|gateway|Default gateway|
 |auth|WAN auth password|
 ### SET
