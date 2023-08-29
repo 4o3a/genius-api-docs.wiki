@@ -31,7 +31,7 @@ C             = indicates a command
 ### Response Format
 All commands receive responses from the device. At least one response will be sent for each command received by the client. The response is tied to the command by the sequence number supplied by the client. This sequence number will be echoed back to the client in the response. The client should check the hex response to determine if the command issued was successful. A zero (0) value indicates success. Any other value represents a failure of the command to execute. The response value is unique and provides insight into the failure mode. It is recommended that any decisions that are made by the client based on a response should use the hexadecimal response to make the decisions. Response Format (from device to client):
 ```
-R<seq_number>|<hex_response>|Message
+R<seq_number>|<hex_response>|<message>
 
 <seq_number>   = numeric, up to 32-bits -- echoed from the command sent from the client
 <hex response> = ASCII hexadecimal number (32-bit) return value (see table below for possibilities)
