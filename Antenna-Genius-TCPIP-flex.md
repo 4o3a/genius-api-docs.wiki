@@ -50,3 +50,22 @@ R12|0|flex 1 serial= ant=ANT2 ptt=LAN
 |ptt|PTT source - LAN or RCA|
 
 ### SET
+Configuring AG-FlexRadio port integration
+```
+C<seq_number>|flex set <port_id> serial=<serial_no> ant=<antenna_port> ptt=<ptt_source>
+
+<port_id>        = Port identifier
+<serial_no>      = Radio serial number for binding
+<antenna_port>   = AG port is connected to: ANT1, ANT2, XVRT
+<ptt_source>     = PTT source: LAN or RCA
+```
+Example:
+```
+C8|flex set 1 serial=1514-3143-6700-7544 ant=ANT1 ptt=LAN
+```
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
+
+Response Example:
+```
+R8|0|
+```
