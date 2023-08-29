@@ -29,12 +29,13 @@ R9|0|band 13 name=Custom_2 freq_start=0.000000 freq_stop=0.000000
 R9|0|band 14 name=Custom_3 freq_start=0.000000 freq_stop=0.000000
 R9|0|band 15 name=Custom_4 freq_start=0.000000 freq_stop=0.000000
 R9|0|
-
-<band_id>     = band identifier (0-15)
-<name>        = custom band name
-<freq_start>  = frequency start
-<freq_stop>   = frequency stop
 ```
+| Parameter | Value|
+|---|---|
+|id|Band identifier 0 - 15|
+|name|Custom band name|
+|freq_start|Frequency start|
+|freq_stop|Frequency stop|
 
 ### SET
 All bands are configurable in terms of name, start frequency, and end frequency upon which the device will detect the current band.
