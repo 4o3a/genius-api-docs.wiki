@@ -35,12 +35,12 @@ After a successful subscription to an available port, API will start sending asy
 ### RELAY
 Subscribe to the output relay board and output(s) changes
 ```
-C<seq_number>|sub output
+C<seq_number>|sub relay
 ```
 
 Example:
 ```
-C21|sub output
+C21|sub relay
 ```
 See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
 
