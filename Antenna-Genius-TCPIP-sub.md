@@ -31,3 +31,21 @@ Response Example:
 R21|0|
 ```
 After a successful subscription to an available port, API will start sending asynchronous updates of port changes via [port](Antenna-Genius-Status-Messages#PORT) Status message
+
+### RELAY
+Subscribe to the output relay board and output(s) changes
+```
+C<seq_number>|sub output
+```
+
+Example:
+```
+C21|sub output
+```
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the radio
+
+Response Example:
+```
+R21|0|
+```
+After a successful subscription to an output relay, API will start sending asynchronous updates of relay changes changes via [relay](Antenna-Genius-Status-Messages#RELAY) Status message
