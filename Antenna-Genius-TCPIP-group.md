@@ -15,7 +15,7 @@ See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on t
 Response Example:
 ```
 R56|0|group 1 in_use=1 name=Group_1 mode=ANT antenna=1 allow_none=1
-R56|0|group 2 in_use=1 name=Group_2 mode=BAND band=4 allow_none=1
+R56|0|group 2 in_use=1 name=Group_2 mode=BAND bands=0004 allow_none=1
 R56|0|
 ```
 | Parameter | Value|
@@ -25,7 +25,7 @@ R56|0|
 |name|User-defined name|
 |mode|Group mode / ANT or BAND|
 |antenna|Group active when antenna port selected|
-|band|Group active when band active|
+|bands|Bands hex mask - the group is active when any of masked band is active|
 |allow_none|Allow no active output inside the group|
 
 ### SET
