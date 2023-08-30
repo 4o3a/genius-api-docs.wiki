@@ -29,3 +29,25 @@ R56|0|
 |allow_none|Allow no active output inside the group|
 
 ### SET
+Configures output group
+```
+C<seq_number>|group set <group_id> in_use=<in_use> name=<name> mode=<ANT|BAND> [antenna=<antenna>|bands=<bands>] allow_none=<allow_none>
+
+<group_id>    = Group identifier
+<in_use>      = Group is in use
+<name>        = User-defined group name
+<mode>        = Group mode / ANT or BAND
+<antenna>     = Antenna selection (ANT mode)
+<bands>       = Band(s) selection (BAND mode)
+<allow_none>  = Allow no active output selected in the group
+```
+Example:
+```
+C17|group set 2 in_use=1 name=Group_2 mode=BAND bands=3 allow_none=1
+```
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
+
+Response Example:
+```
+R17|0|
+```
