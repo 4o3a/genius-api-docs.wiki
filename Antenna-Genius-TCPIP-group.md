@@ -25,7 +25,7 @@ R56|0|
 |name|User-defined name|
 |mode|Group mode / ANT or BAND|
 |antenna|Group active when antenna port selected|
-|bands|Bands hex mask - the group is active when any of masked band is active|
+|bands|Bands mask (hex) - the group is active when any of the masked band is active|
 |allow_none|Allow no active output inside the group|
 
 ### SET
