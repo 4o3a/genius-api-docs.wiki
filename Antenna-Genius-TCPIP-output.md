@@ -58,3 +58,17 @@ R17|0|
 R18|0|
 ```
 ### INIT
+Initializes output configuration - mandatory before configuring group(s) and output(s).
+```
+C<seq_number>|output init
+```
+Example:
+```
+C67|output init
+```
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
+
+Response Example:
+```
+R67|0|
+```
