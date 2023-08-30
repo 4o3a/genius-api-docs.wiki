@@ -1,0 +1,31 @@
+### LIST
+This command is used to list the available output groups.
+
+```
+C<seq_number>|group list
+```
+Example:
+```
+C56|group list
+```
+The command will return the list of configured output groups in multiple responses with the same <seq_number>, containing a message with group information prior to returning the OK status.
+
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
+
+Response Example:
+```
+R56|0|group 1 in_use=1 name=Group_1 mode=ANT antenna=1 allow_none=1
+R56|0|group 2 in_use=1 name=Group_2 mode=BAND band=4 allow_none=1
+R56|0|
+```
+| Parameter | Value|
+|---|---|
+|id|Group identifier|
+|in_use|Is the group in use|
+|name|User-defined name|
+|mode|Group mode / ANT or BAND|
+|antenna|Group active when antenna port selected|
+|band|Group active when band active|
+|allow_none|Allow no active output inside the group|
+
+### SET
