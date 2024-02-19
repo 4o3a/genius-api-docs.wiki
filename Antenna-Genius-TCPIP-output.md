@@ -47,7 +47,7 @@ Example:
 ```
 C17|output set 1 in_use=1 group=1 name=Output_1 mask=01 state=01 hotkey=0 trx=0
 
-C18|group set 1 active=1
+C18|output set 1 active=1
 ```
 See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
 
