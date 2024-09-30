@@ -47,3 +47,22 @@ R17|0|stack in_use=1 serial=9A-3A-DC mode=1
 |mode|Stacking mode - 0 = A/B switch, 1 = Using ports 7&8|
 
 ### SET
+This command is used to configure stack parameters.
+```
+C<seq_number>|stack set <in_use> [serial=<serial_no>] [mode=<mode>]
+
+<in_use>      = boolean representing if stacking is enabled
+<serial>      = AG serial number
+<mode>        = Stacking mode - 0 = A/B switch, 1 = Using ports 7&8
+```
+Example:
+```
+C7|antenna set in_use=1 serial=AB-CD-EF mode=1
+```
+See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
+
+Response Example:
+```
+R7|0|
+```
+Whenever the mode is changed, each connected client that previously executed [sub antenna](Antenna-Genius-TCPIP-sub#ANTENNA) will receive the [antenna reload](Antenna-Genius-Status-Messages#ANTENNA) update status indicating that the antenna list has changed.
