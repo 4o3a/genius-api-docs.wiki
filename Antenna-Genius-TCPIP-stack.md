@@ -38,7 +38,7 @@ See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on t
 
 Response Example:
 ```
-R17|0|stack in_use=1 serial=9A-3A-DC ports=8
+R17|0|stack in_use=1 serial=9A-3A-DC mode=1
 ```
 | Parameter | Value|
 |---|---|
