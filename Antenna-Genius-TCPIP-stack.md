@@ -44,6 +44,6 @@ R17|0|stack in_use=1 serial=9A-3A-DC ports=8
 |---|---|
 |in_use|Boolean representing if stacking is enabled|
 |serial|AG serial number - used for stacking|
-|antennas|Number of additional antenna ports stacked|
+|mode|Stacking mode - 0 = A/B switch, 1 = Using ports 7&8|
 
 ### SET
