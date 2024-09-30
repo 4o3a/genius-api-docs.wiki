@@ -57,7 +57,7 @@ C<seq_number>|stack set <in_use> [serial=<serial_no>] [mode=<mode>]
 ```
 Example:
 ```
-C7|antenna set in_use=1 serial=AB-CD-EF mode=1
+C7|stack in_use=1 serial=AB-CD-EF mode=1
 ```
 See [Response Format](Antenna-Genius-TCPIP-API#response-format) for details on the format of the response messages from the device
 
